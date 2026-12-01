@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "src": "assets/photo_01.jpg",
+    "isBus": false,
+    "description": "오토바이"
+  },
+  {
+    "id": 2,
+    "src": "assets/photo_02.jpg",
+    "isBus": true,
+    "description": "녹색 시내버스"
+  },
+  {
+    "id": 3,
+    "src": "assets/photo_03.jpg",
+    "isBus": false,
+    "description": "흰색 승용차"
+  },
+  {
+    "id": 4,
+    "src": "assets/photo_04.jpg",
+    "isBus": true,
+    "description": "파란색 캐릭터 버스"
+  },
+  {
+    "id": 5,
+    "src": "assets/photo_05.jpg",
+    "isBus": false,
+    "description": "교량 위 승용차"
+  },
+  {
+    "id": 6,
+    "src": "assets/photo_06.jpg",
+    "isBus": false,
+    "description": "빨간색 오토바이"
+  },
+  {
+    "id": 7,
+    "src": "assets/photo_07.jpg",
+    "isBus": false,
+    "description": "회색 승용차"
+  },
+  {
+    "id": 8,
+    "src": "assets/photo_08.jpg",
+    "isBus": false,
+    "description": "스쿠터"
+  },
+  {
+    "id": 9,
+    "src": "assets/photo_09.jpg",
+    "isBus": true,
+    "description": "파란색 시내버스"
+  }
+]
